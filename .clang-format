@@ -1,0 +1,114 @@
+---
+# 基础格式风格（可选：LLVM, Google, Chromium, Mozilla, WebKit, Microsoft, GNU）
+BasedOnStyle: LLVM
+
+# 语言: 自动检测或指定 Cpp/C/Java/JavaScript/...
+Language: Cpp
+
+# 访问修饰符（public/private/protected）的缩进
+AccessModifierOffset: -4
+
+# 对齐连续行的尾随注释
+AlignTrailingComments: true
+
+# 允许函数声明的所有参数放在下一行
+AllowAllParametersOfDeclarationOnNextLine: true
+
+# 允许短的 if 语句放在一行
+AllowShortIfStatementsOnASingleLine: true
+
+# 允许短的循环放在一行
+AllowShortLoopsOnASingleLine: true
+
+# 总是将返回类型放在单独的行
+AlwaysBreakAfterReturnType: None
+
+# 总是在多行字符串字面量前换行
+AlwaysBreakBeforeMultilineStrings: false
+
+# 在模板声明后换行
+AlwaysBreakTemplateDeclarations: Yes
+
+# 二进制操作符换行风格（可选：None, NonAssignment, All）
+BinPackArguments: true
+BinPackParameters: true
+
+# 大括号换行风格（可选：BS_Attach, BS_Linux, BS_Stroustrup, BS_Allman, BS_GNU）
+BreakBeforeBraces: Attach
+
+# 在继承列表后换行
+BreakInheritanceList: BeforeColon
+
+# 行长度限制
+ColumnLimit: 200
+
+# 缩进宽度
+IndentWidth: 4
+
+# 连续空行的最大数量
+MaxEmptyLinesToKeep: 1
+
+# 命名空间缩进（可选：None, Inner, All）
+NamespaceIndentation: None
+
+# 指针和引用的对齐（可选：Left, Right, Middle）
+PointerAlignment: Left
+
+# 缩进 case 标签
+IndentCaseLabels: true
+
+# 在 C++11 列表初始化时缩进
+IndentWrappedFunctionNames: false
+
+# 保留块中的空行
+KeepEmptyLinesAtTheStartOfBlocks: true
+
+# 连续行的缩进宽度
+ContinuationIndentWidth: 4
+
+# 在构造函数初始化列表的冒号后换行
+BreakConstructorInitializers: BeforeColon
+
+# 在 C++11 大括号列表前换行
+# BreakBeforeBraces: Custom
+# BraceWrapping:
+#  AfterClass: false
+#  AfterControlStatement: false
+#  AfterEnum: false
+#  AfterFunction: true
+#  AfterNamespace: false
+#  AfterObjCDeclaration: false
+#  AfterStruct: false
+#  AfterUnion: false
+#  BeforeCatch: false
+#  BeforeElse: false
+#  IndentBraces: false
+
+# 在 .cpp 和 .h 文件中排序 include
+SortIncludes: true
+
+# 在注释中插入空格
+SpacesInLineCommentPrefix:
+  Minimum: 1
+  Maximum: -1
+
+# 在容器字面量中插入空格
+SpacesInContainerLiterals: true
+
+# 在圆括号后插入空格
+SpacesInParentheses: false
+
+# 在方括号后插入空格
+SpacesInSquareBrackets: false
+
+# 标准（可选：c++03, c++11, Auto, ...）
+Standard: Auto
+
+# Tab 宽度
+TabWidth: 4
+
+# 使用 Tab 字符
+UseTab: Never
+
+# 在模板参数列表后换行
+# BreakTemplateDeclarations: MultiLine
