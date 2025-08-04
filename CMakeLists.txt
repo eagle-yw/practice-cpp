@@ -9,3 +9,5 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 add_executable(practice-cpp main.cpp)
 
 add_subdirectory(SmartPtr)
+
+add_subdirectory(PracticeRanges)
